@@ -83,7 +83,7 @@ To install **DASSH_mephi**, clone its repo and execute the following command ins
 
 ## How to cite
 
-If you use **DASSH_nc** in your research, please consider citing the following items:
+If you use **DASSH** in your research, please consider citing the following items:
 
 * Milos Atz, Micheal A. Smith, Florent Heidet. “DASSH software for ducted assembly thermal hydraulics calculations – overview and benchmark”. Transactions of the American Nuclear Society 123 pp. 1673-1676 (2020). [URL](https://www.ans.org/pubs/transactions/article-49036/).
 

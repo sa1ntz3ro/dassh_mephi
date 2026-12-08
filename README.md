@@ -1,7 +1,7 @@
 # Ducted Assembly Steady State Heat Transfer Software (DASSH_nc) - forked from ANL DASSH
 [![License](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
 
-**DASSH_nc** is the <em>new</em>cleo's fork of the ANL DASSH repository (https://github.com/dassh-dev/dassh).
+**DASSH_mephi** is the <em>new</em>mephi's fork from cleo's fork of the ANL DASSH repository (https://github.com/dassh-dev/dassh).
 
 
 ## Introduction
@@ -69,7 +69,7 @@ To run the code, the following dependencies must be satisfied:
 
 ## Installation
 
-To install **DASSH_nc**, clone its repo and execute the following command inside the base folder:
+To install **DASSH_mephi**, clone its repo and execute the following command inside the base folder:
 
     pip install .
 
@@ -100,4 +100,4 @@ For information about the original repository, please follow the recommendations
 
 ## License
 
-DASSH_nc is distributed under the [BSD-3](https://opensource.org/licenses/BSD-3-Clause) license.
+

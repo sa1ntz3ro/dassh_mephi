@@ -1,4 +1,4 @@
-# Ducted Assembly Steady State Heat Transfer Software (DASSH_nc) - forked from ANL DASSH
+# Ducted Assembly Steady State Heat Transfer Software (DASSH_mephi) - forked from ANL DASSH
 [![License](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
 
 **DASSH_mephi** is the <em>new</em>mephi's fork from cleo's fork of the ANL DASSH repository (https://github.com/dassh-dev/dassh).
